@@ -1,15 +1,15 @@
 {
-  "run_date": "2026-12-18",
-  "data_through": "2026-10",
+  "run_date": "2026-12-25",
+  "data_through": "2026-11",
   "lagged_series": [
-    "SPREAD (last: 2026-10)",
-    "HSN1F_YOY (last: 2026-10)",
-    "FEDFUNDS (last: 2026-10)",
-    "CPILFESL_YOY (last: 2026-10)",
-    "PPIACO_YOY (last: 2026-10)",
-    "HOUST_YOY (last: 2026-10)"
+    "SPREAD (last: 2026-11)",
+    "HSN1F_YOY (last: 2026-11)",
+    "FEDFUNDS (last: 2026-11)",
+    "CPILFESL_YOY (last: 2026-11)",
+    "PPIACO_YOY (last: 2026-11)",
+    "HOUST_YOY (last: 2026-11)"
   ],
-  "ensemble_probability": 9.18,
+  "ensemble_probability": 9.75,
   "bic_probability": 17.91,
   "ci_lower": 10.98,
   "ci_upper": 24.37,
@@ -19,7 +19,7 @@
     "NY Fed (Spread Only)": 11.42,
     "Wright (Spread + FF)": 7.33,
     "BIC-Selected": 17.91,
-    "Estrella-Mishkin": 8.06,
+    "Estrella-Mishkin": 10.91,
     "Chauvet-Piger": 1.18
   },
   "bic_selected_features": [
